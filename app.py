@@ -7,6 +7,8 @@ from flask import Flask, request, jsonify, send_file, after_this_request, send_f
 import yt_dlp as youtube_dl
 from pytube import YouTube
 
+import utils.transport
+import utils.session
 # Configuración de logging
 logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger(__name__)
